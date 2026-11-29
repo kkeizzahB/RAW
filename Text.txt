@@ -1,7 +1,12 @@
 
  ‼️UPDATE ALERT‼️ 
 Hello guys,
-
+sorry for the delay 
+I know you were expecting latest keith fix today but I got held up so you will have to wait from now 
+maybe tonight I might release it 
+so keep on checking github.com/kkeizza/Keith to sync fork whenever you see the update 
+many thngs have been fix such as view once , etc 
+and again as our previous update for just a reminder of last update 
 Keith MD is moving to v4 with a new short session format. If you already have a running bot, don't renew it — let it expire or deploy a new one.
 
 · hosting.keithsite.lol users: No worries — deploying will automatically give you the latest Keith MD.
