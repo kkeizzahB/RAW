@@ -1,7 +1,7 @@
 {
-  "latestVersion": "1.1.26",
+  "latestVersion": "1.1.46",
   "minimumVersion": "1.0.0",
   "downloadUrl": "https://github.com/kkeizzahB/keithflix/raw/refs/heads/main/keithflix.apk",
   "forceUpdate": false,
-  "message": "i have fixed error in sports stream , fixed all movie errors"
+  "message": "improved the UI , added signup for ultimacy and fixed a lot"
 }
