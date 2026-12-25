@@ -1,7 +1,6 @@
 {
-  "latestVersion": "1.1.83",
+  "latestVersion": "1.1.89",
   "minimumVersion": "1.0.0",
   "downloadUrl": "https://github.com/kkeizzahB/keithflix/raw/refs/heads/main/keithflix.apk",
   "forceUpdate": false,
-  "message": "reduced app size fixed the play protect error now scanning will be safe .Added hotspot sharing of keithflix movie files under networks"
-}
+  "message": "fixed the 404 error and the database sign up etc will be back officially by 10th of January "
